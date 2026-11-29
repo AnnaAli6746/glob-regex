@@ -1,6 +1,6 @@
 {
   "name": "glob-regex",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "Convert glob patterns to anchored regular expressions.",
   "type": "module",
   "main": "src/index.js",
